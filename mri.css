@@ -32,3 +32,6 @@
 @media(max-width:1100px){.mri-matrix{width:218px;bottom:56px}}
 @media(max-width:760px){.mri-matrix{left:8px;bottom:36px;width:188px;padding:6px;gap:3px}.mri-matrix-head strong{font-size:11px}.mri-matrix-head>span,.mri-matrix-axes,.mri-matrix-values{font-size:9px}}
 @media(max-width:360px){.mri-matrix{width:178px}.mri-matrix-values{font-size:8px}}
+
+/* Linked Pionex symbols retain the existing two-column sector layout. */
+.mri-members a.mri-member{color:#cbe3ef;text-decoration:none;cursor:pointer}.mri-members a.mri-member:hover,.mri-members a.mri-member:focus-visible{color:#36cde5;text-decoration:underline}.mri-members a.mri-member:focus-visible{outline:1px solid #36cde5;outline-offset:2px;border-radius:2px}
